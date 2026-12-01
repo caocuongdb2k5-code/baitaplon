@@ -1,0 +1,290 @@
+[
+    {
+        "bookingId": "B001",
+        "quantity": 2,
+        "serviceId": "S02",
+        "serviceName": "An sang",
+        "unitPriceAtUse": 80000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B001",
+        "quantity": 2,
+        "serviceId": "S03",
+        "serviceName": "Nuoc suoi",
+        "unitPriceAtUse": 15000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B002",
+        "quantity": 2,
+        "serviceId": "S04",
+        "serviceName": "Bua toi",
+        "unitPriceAtUse": 150000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B002",
+        "quantity": 3,
+        "serviceId": "S05",
+        "serviceName": "Ca phe sua",
+        "unitPriceAtUse": 35000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B003",
+        "quantity": 2,
+        "serviceId": "S01",
+        "serviceName": "Giat ui",
+        "unitPriceAtUse": 50000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B003",
+        "quantity": 4,
+        "serviceId": "S02",
+        "serviceName": "An sang",
+        "unitPriceAtUse": 80000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B003",
+        "quantity": 1,
+        "serviceId": "S06",
+        "serviceName": "Thue xe may",
+        "unitPriceAtUse": 150000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B004",
+        "quantity": 4,
+        "serviceId": "S03",
+        "serviceName": "Nuoc suoi",
+        "unitPriceAtUse": 15000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B005",
+        "quantity": 3,
+        "serviceId": "S02",
+        "serviceName": "An sang",
+        "unitPriceAtUse": 80000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B005",
+        "quantity": 1,
+        "serviceId": "S04",
+        "serviceName": "Bua toi",
+        "unitPriceAtUse": 150000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B006",
+        "quantity": 3,
+        "serviceId": "S01",
+        "serviceName": "Giat ui",
+        "unitPriceAtUse": 50000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B006",
+        "quantity": 4,
+        "serviceId": "S05",
+        "serviceName": "Ca phe sua",
+        "unitPriceAtUse": 35000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B007",
+        "quantity": 3,
+        "serviceId": "S02",
+        "serviceName": "An sang",
+        "unitPriceAtUse": 80000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B007",
+        "quantity": 2,
+        "serviceId": "S04",
+        "serviceName": "Bua toi",
+        "unitPriceAtUse": 150000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B007",
+        "quantity": 4,
+        "serviceId": "S03",
+        "serviceName": "Nuoc suoi",
+        "unitPriceAtUse": 15000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B008",
+        "quantity": 2,
+        "serviceId": "S06",
+        "serviceName": "Thue xe may",
+        "unitPriceAtUse": 150000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B008",
+        "quantity": 2,
+        "serviceId": "S03",
+        "serviceName": "Nuoc suoi",
+        "unitPriceAtUse": 15000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B009",
+        "quantity": 2,
+        "serviceId": "S02",
+        "serviceName": "An sang",
+        "unitPriceAtUse": 80000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B009",
+        "quantity": 1,
+        "serviceId": "S01",
+        "serviceName": "Giat ui",
+        "unitPriceAtUse": 50000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B010",
+        "quantity": 3,
+        "serviceId": "S04",
+        "serviceName": "Bua toi",
+        "unitPriceAtUse": 150000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B010",
+        "quantity": 2,
+        "serviceId": "S05",
+        "serviceName": "Ca phe sua",
+        "unitPriceAtUse": 35000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B011",
+        "quantity": 3,
+        "serviceId": "S03",
+        "serviceName": "Nuoc suoi",
+        "unitPriceAtUse": 15000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B011",
+        "quantity": 1,
+        "serviceId": "S06",
+        "serviceName": "Thue xe may",
+        "unitPriceAtUse": 150000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B012",
+        "quantity": 3,
+        "serviceId": "S02",
+        "serviceName": "An sang",
+        "unitPriceAtUse": 80000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B012",
+        "quantity": 2,
+        "serviceId": "S01",
+        "serviceName": "Giat ui",
+        "unitPriceAtUse": 50000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B013",
+        "quantity": 4,
+        "serviceId": "S02",
+        "serviceName": "An sang",
+        "unitPriceAtUse": 80000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B013",
+        "quantity": 3,
+        "serviceId": "S04",
+        "serviceName": "Bua toi",
+        "unitPriceAtUse": 150000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B013",
+        "quantity": 2,
+        "serviceId": "S05",
+        "serviceName": "Ca phe sua",
+        "unitPriceAtUse": 35000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B014",
+        "quantity": 1,
+        "serviceId": "S01",
+        "serviceName": "Giat ui",
+        "unitPriceAtUse": 50000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B014",
+        "quantity": 4,
+        "serviceId": "S03",
+        "serviceName": "Nuoc suoi",
+        "unitPriceAtUse": 15000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B015",
+        "quantity": 2,
+        "serviceId": "S02",
+        "serviceName": "An sang",
+        "unitPriceAtUse": 80000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B015",
+        "quantity": 2,
+        "serviceId": "S05",
+        "serviceName": "Ca phe sua",
+        "unitPriceAtUse": 35000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B017",
+        "quantity": 2,
+        "serviceId": "S02",
+        "serviceName": "An sang",
+        "unitPriceAtUse": 80000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B017",
+        "quantity": 3,
+        "serviceId": "S03",
+        "serviceName": "Nuoc suoi",
+        "unitPriceAtUse": 15000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B018",
+        "quantity": 1,
+        "serviceId": "S04",
+        "serviceName": "Bua toi",
+        "unitPriceAtUse": 150000.0,
+        "usedAt": "2026-11-11 11:13"
+    },
+    {
+        "bookingId": "B018",
+        "quantity": 2,
+        "serviceId": "S01",
+        "serviceName": "Giat ui",
+        "unitPriceAtUse": 50000.0,
+        "usedAt": "2026-11-11 11:13"
+    }
+]

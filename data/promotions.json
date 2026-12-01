@@ -1,8 +1,38 @@
 [
     {
+        "description": "Uu dai dau nam quy 1",
+        "discountPercent": 5.0,
+        "quarter": 1,
+        "roomType": "ALL"
+    },
+    {
+        "description": "Uu dai phong doi mua he",
+        "discountPercent": 10.0,
+        "quarter": 2,
+        "roomType": "DOUBLE"
+    },
+    {
+        "description": "Uu dai mua thu quy 3",
+        "discountPercent": 5.0,
+        "quarter": 3,
+        "roomType": "ALL"
+    },
+    {
+        "description": "Giam gia phong don quy 3",
+        "discountPercent": 8.0,
+        "quarter": 3,
+        "roomType": "SINGLE"
+    },
+    {
         "description": "Uu dai phong VIP quy 4",
         "discountPercent": 10.0,
         "quarter": 4,
         "roomType": "VIP"
+    },
+    {
+        "description": "Uu dai phong doi cuoi nam",
+        "discountPercent": 5.0,
+        "quarter": 4,
+        "roomType": "DOUBLE"
     }
 ]

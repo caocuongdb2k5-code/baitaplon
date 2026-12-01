@@ -22,5 +22,17 @@
         "name": "Bua toi",
         "serviceId": "S04",
         "unitPrice": 150000.0
+    },
+    {
+        "category": "FOOD",
+        "name": "Ca phe sua",
+        "serviceId": "S05",
+        "unitPrice": 35000.0
+    },
+    {
+        "category": "OTHER",
+        "name": "Thue xe may",
+        "serviceId": "S06",
+        "unitPrice": 150000.0
     }
 ]

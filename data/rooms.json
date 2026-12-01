@@ -1,0 +1,74 @@
+[
+    {
+        "basePrice": 300000.0,
+        "id": "P101",
+        "status": "AVAILABLE",
+        "type": "SINGLE"
+    },
+    {
+        "basePrice": 300000.0,
+        "id": "P102",
+        "status": "BOOKED",
+        "type": "SINGLE"
+    },
+    {
+        "basePrice": 350000.0,
+        "id": "P103",
+        "status": "AVAILABLE",
+        "type": "SINGLE"
+    },
+    {
+        "basePrice": 350000.0,
+        "id": "P104",
+        "status": "CLEANING",
+        "type": "SINGLE"
+    },
+    {
+        "basePrice": 450000.0,
+        "id": "P201",
+        "status": "OCCUPIED",
+        "type": "DOUBLE"
+    },
+    {
+        "basePrice": 450000.0,
+        "id": "P202",
+        "status": "AVAILABLE",
+        "type": "DOUBLE"
+    },
+    {
+        "basePrice": 500000.0,
+        "id": "P203",
+        "status": "BOOKED",
+        "type": "DOUBLE"
+    },
+    {
+        "basePrice": 500000.0,
+        "id": "P204",
+        "status": "AVAILABLE",
+        "type": "DOUBLE"
+    },
+    {
+        "basePrice": 800000.0,
+        "id": "P301",
+        "status": "OCCUPIED",
+        "type": "VIP"
+    },
+    {
+        "basePrice": 850000.0,
+        "id": "P302",
+        "status": "AVAILABLE",
+        "type": "VIP"
+    },
+    {
+        "basePrice": 900000.0,
+        "id": "P303",
+        "status": "AVAILABLE",
+        "type": "VIP"
+    },
+    {
+        "basePrice": 1000000.0,
+        "id": "P304",
+        "status": "AVAILABLE",
+        "type": "VIP"
+    }
+]

@@ -1,0 +1,202 @@
+[
+    {
+        "actualCheckIn": "2026-01-10 14:15",
+        "actualCheckOut": "2026-01-12 11:30",
+        "bookingId": "B001",
+        "cccd": "001095000001",
+        "expectedCheckIn": "2026-01-10 14:00",
+        "expectedCheckOut": "2026-01-12 12:00",
+        "roomId": "P101",
+        "status": "CHECKED_OUT"
+    },
+    {
+        "actualCheckIn": "2026-02-14 13:50",
+        "actualCheckOut": "2026-02-17 11:45",
+        "bookingId": "B002",
+        "cccd": "001196000002",
+        "expectedCheckIn": "2026-02-14 14:00",
+        "expectedCheckOut": "2026-02-17 12:00",
+        "roomId": "P201",
+        "status": "CHECKED_OUT"
+    },
+    {
+        "actualCheckIn": "2026-03-05 14:30",
+        "actualCheckOut": "2026-03-08 12:00",
+        "bookingId": "B003",
+        "cccd": "079094000003",
+        "expectedCheckIn": "2026-03-05 14:00",
+        "expectedCheckOut": "2026-03-08 12:00",
+        "roomId": "P301",
+        "status": "CHECKED_OUT"
+    },
+    {
+        "actualCheckIn": "2026-04-02 14:00",
+        "actualCheckOut": "2026-04-04 11:15",
+        "bookingId": "B004",
+        "cccd": "079098000004",
+        "expectedCheckIn": "2026-04-02 14:00",
+        "expectedCheckOut": "2026-04-04 12:00",
+        "roomId": "P102",
+        "status": "CHECKED_OUT"
+    },
+    {
+        "actualCheckIn": "2026-04-20 15:00",
+        "actualCheckOut": "2026-04-23 10:30",
+        "bookingId": "B005",
+        "cccd": "048197000005",
+        "expectedCheckIn": "2026-04-20 14:00",
+        "expectedCheckOut": "2026-04-23 12:00",
+        "roomId": "P202",
+        "status": "CHECKED_OUT"
+    },
+    {
+        "actualCheckIn": "2026-05-11 14:10",
+        "actualCheckOut": "2026-05-15 11:50",
+        "bookingId": "B006",
+        "cccd": "031093000006",
+        "expectedCheckIn": "2026-05-11 14:00",
+        "expectedCheckOut": "2026-05-15 12:00",
+        "roomId": "P203",
+        "status": "CHECKED_OUT"
+    },
+    {
+        "actualCheckIn": "2026-06-08 14:00",
+        "actualCheckOut": "2026-06-11 12:00",
+        "bookingId": "B007",
+        "cccd": "036199000007",
+        "expectedCheckIn": "2026-06-08 14:00",
+        "expectedCheckOut": "2026-06-11 12:00",
+        "roomId": "P302",
+        "status": "CHECKED_OUT"
+    },
+    {
+        "actualCheckIn": "2026-06-29 14:20",
+        "actualCheckOut": "2026-07-02 11:00",
+        "bookingId": "B008",
+        "cccd": "024092000008",
+        "expectedCheckIn": "2026-06-29 14:00",
+        "expectedCheckOut": "2026-07-02 12:00",
+        "roomId": "P204",
+        "status": "CHECKED_OUT"
+    },
+    {
+        "actualCheckIn": "2026-07-18 14:05",
+        "actualCheckOut": "2026-07-21 11:40",
+        "bookingId": "B009",
+        "cccd": "075195000009",
+        "expectedCheckIn": "2026-07-18 14:00",
+        "expectedCheckOut": "2026-07-21 12:00",
+        "roomId": "P103",
+        "status": "CHECKED_OUT"
+    },
+    {
+        "actualCheckIn": "2026-08-05 14:00",
+        "actualCheckOut": "2026-08-08 11:30",
+        "bookingId": "B010",
+        "cccd": "001095000001",
+        "expectedCheckIn": "2026-08-05 14:00",
+        "expectedCheckOut": "2026-08-08 12:00",
+        "roomId": "P303",
+        "status": "CHECKED_OUT"
+    },
+    {
+        "actualCheckIn": "2026-08-19 15:00",
+        "actualCheckOut": "2026-08-22 11:20",
+        "bookingId": "B011",
+        "cccd": "056091000010",
+        "expectedCheckIn": "2026-08-19 14:00",
+        "expectedCheckOut": "2026-08-22 12:00",
+        "roomId": "P101",
+        "status": "CHECKED_OUT"
+    },
+    {
+        "actualCheckIn": "2026-09-10 14:10",
+        "actualCheckOut": "2026-09-13 11:00",
+        "bookingId": "B012",
+        "cccd": "092096000011",
+        "expectedCheckIn": "2026-09-10 14:00",
+        "expectedCheckOut": "2026-09-13 12:00",
+        "roomId": "P201",
+        "status": "CHECKED_OUT"
+    },
+    {
+        "actualCheckIn": "2026-10-03 13:45",
+        "actualCheckOut": "2026-10-06 11:30",
+        "bookingId": "B013",
+        "cccd": "038198000012",
+        "expectedCheckIn": "2026-10-03 14:00",
+        "expectedCheckOut": "2026-10-06 12:00",
+        "roomId": "P304",
+        "status": "CHECKED_OUT"
+    },
+    {
+        "actualCheckIn": "2026-10-20 14:30",
+        "actualCheckOut": "2026-10-23 12:00",
+        "bookingId": "B014",
+        "cccd": "001196000002",
+        "expectedCheckIn": "2026-10-20 14:00",
+        "expectedCheckOut": "2026-10-23 12:00",
+        "roomId": "P202",
+        "status": "CHECKED_OUT"
+    },
+    {
+        "actualCheckIn": "2026-11-08 14:15",
+        "actualCheckOut": "2026-11-11 09:30",
+        "bookingId": "B015",
+        "cccd": "040090000013",
+        "expectedCheckIn": "2026-11-08 14:00",
+        "expectedCheckOut": "2026-11-11 10:00",
+        "roomId": "P104",
+        "status": "CHECKED_OUT"
+    },
+    {
+        "actualCheckIn": "-",
+        "actualCheckOut": "-",
+        "bookingId": "B016",
+        "cccd": "079094000003",
+        "expectedCheckIn": "2026-08-10 14:00",
+        "expectedCheckOut": "2026-08-12 12:00",
+        "roomId": "P202",
+        "status": "CANCELLED"
+    },
+    {
+        "actualCheckIn": "2026-11-09 14:20",
+        "actualCheckOut": "-",
+        "bookingId": "B017",
+        "cccd": "074197000014",
+        "expectedCheckIn": "2026-11-09 14:00",
+        "expectedCheckOut": "2026-11-12 12:00",
+        "roomId": "P201",
+        "status": "CHECKED_IN"
+    },
+    {
+        "actualCheckIn": "2026-11-10 15:00",
+        "actualCheckOut": "-",
+        "bookingId": "B018",
+        "cccd": "049094000015",
+        "expectedCheckIn": "2026-11-10 14:00",
+        "expectedCheckOut": "2026-11-13 12:00",
+        "roomId": "P301",
+        "status": "CHECKED_IN"
+    },
+    {
+        "actualCheckIn": "-",
+        "actualCheckOut": "-",
+        "bookingId": "B019",
+        "cccd": "068199000016",
+        "expectedCheckIn": "2026-11-11 14:00",
+        "expectedCheckOut": "2026-11-13 12:00",
+        "roomId": "P102",
+        "status": "RESERVED"
+    },
+    {
+        "actualCheckIn": "-",
+        "actualCheckOut": "-",
+        "bookingId": "B020",
+        "cccd": "079098000004",
+        "expectedCheckIn": "2026-11-12 14:00",
+        "expectedCheckOut": "2026-11-15 12:00",
+        "roomId": "P203",
+        "status": "RESERVED"
+    }
+]
