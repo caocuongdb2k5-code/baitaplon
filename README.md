@@ -85,4 +85,6 @@ Thu muc `data/` va `invoices/` da duoc nap san du lieu mau de kiem thu ngay:
 
 - [So do lop UML & Phan tich OOP](doc/CLASS_DIAGRAM.md)
 - [Kien truc 3 tang, Luong nghiep vu & Cau hoi van dap](doc/ARCHITECTURE_AND_FLOWS.md)
+- [Tai lieu doc hieu du an & On tap van dap chi tiet](doc/ON_TAP_VAN_DAP.md)
+- [Bai noi & Kich ban demo bao ve truc tiep](doc/SLIDE_THUYET_TRINH.md)
 
